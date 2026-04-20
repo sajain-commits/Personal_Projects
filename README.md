@@ -1,2 +1,2 @@
 # Personal_Projects
-TBD
+Journal App Secure Backend Application
